@@ -1,0 +1,49 @@
+# ===========================
+# Python / Django
+# ===========================
+venv/
+venv-wsl/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Variables de entorno (NUNCA subir)
+.env
+
+# Base de datos local
+*.sqlite3
+
+# Archivos de media subidos
+media/
+
+# Archivos estáticos generados
+staticfiles/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===========================
+# Frontend (Node / Vite)
+# ===========================
+node_modules/
+dist/
+.vite-temp/
+*.local
+
+# ===========================
+# Editores y sistema
+# ===========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
